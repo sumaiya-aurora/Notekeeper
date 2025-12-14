@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_500">#6750A4</color>
+    <color name="purple_700">#5B3EA4</color>
+    <color name="teal_200">#03DAC5</color>
+
+    <!-- Needed by adaptive launcher icon -->
+    <color name="ic_launcher_background">#6750A4</color>
+</resources>
